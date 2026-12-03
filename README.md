@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <!-- Анимация змейки --> 
-<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nasirox/Felix/output/github-contribution-grid-snake-dark.svg" /> <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nasirox/Felix/output/github-contribution-grid-snake.svg" /> </picture>
+<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gabryelf/Gabryelf/output/github-contribution-grid-snake-dark.svg" /> <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Gabryelf/Gabryelf/output/github-contribution-grid-snake.svg" /> </picture>
